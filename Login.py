@@ -1,6 +1,6 @@
 ##PYthon code
-file = open("login.txt", "a")
-file2 = open("login.txt", "r")
+file = open("deinetxt.txt", "a")
+file2 = open("deinetxt.txt", "r")
 
 print("1: Registieren")
 print("2: Anmelden")
